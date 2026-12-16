@@ -13,7 +13,7 @@ use Psr\Http\Message\ResponseInterface;
 
 final class HttpTransport
 {
-    public const SDK_VERSION = '0.2.0';
+    public const SDK_VERSION = '0.3.0';
     public const API_VERSION = '2026-09-22';
     private readonly ClientInterface $http;
     private readonly ApiHosts $hosts;

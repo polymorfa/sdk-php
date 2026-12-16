@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "repository": "polymorfa/sdks",
-  "sourceSha": "f2f5300ff3c747c23c42b423db6907493527d474",
-  "fingerprint": "27d4abeb834ece1b08f8c6e0ec1552bdc341aef4b4235c7656fefcbd8449fc49",
+  "sourceSha": "f7d052055ec4f55412b7868e9e32200f1b838f27",
+  "fingerprint": "89cffdd10e4e9b6604b59511427358f8d24af72eaa0680f2d4e249eb559a1eb9",
   "channel": "stable",
   "versions": {
-    "semver": "0.2.0",
-    "python": "0.2.0",
-    "goTag": "packages/go/v0.2.0"
+    "semver": "0.3.0",
+    "python": "0.3.0",
+    "goTag": "packages/go/v0.3.0"
   },
   "sourceSdkCommit": "e24cb176fc1124f5fe852ff6c77902648fd13b4a",
   "acceptance": null,
@@ -31,7 +31,7 @@
     "authorization": {
       "eventName": "workflow_dispatch",
       "ref": "refs/heads/main",
-      "runUrl": "https://github.com/polymorfa/sdks/actions/runs/49883479193",
+      "runUrl": "https://github.com/polymorfa/sdks/actions/runs/49904511267",
       "actor": "purpshell"
     },
     "featureContracts": [
@@ -230,61 +230,61 @@
     ],
     "coverage": {
       "path": "contracts/coverage.json",
-      "sha256": "522a58689a32e49b879ea1828a1ecd6e5f6f42abd981b81a1e867da8b2479dc1",
+      "sha256": "b08c03076af96813bb08fb28b4570b992227a1b3399d552cfe871f4798110e48",
       "sourceCommit": "fefd76322f38d473811e40af9fed9ee02a0ad90e",
       "operationCount": 709,
       "languages": {
         "typescript": {
           "counts": {
-            "covered": 530,
+            "covered": 522,
             "partial": 0,
             "missing": 0,
-            "excluded": 179
+            "excluded": 187
           },
           "incomplete": []
         },
         "go": {
           "counts": {
-            "covered": 530,
+            "covered": 522,
             "partial": 0,
             "missing": 0,
-            "excluded": 179
+            "excluded": 187
           },
           "incomplete": []
         },
         "python": {
           "counts": {
-            "covered": 530,
+            "covered": 522,
             "partial": 0,
             "missing": 0,
-            "excluded": 179
+            "excluded": 187
           },
           "incomplete": []
         },
         "php": {
           "counts": {
-            "covered": 530,
+            "covered": 522,
             "partial": 0,
             "missing": 0,
-            "excluded": 179
+            "excluded": 187
           },
           "incomplete": []
         },
         "dotnet": {
           "counts": {
-            "covered": 530,
+            "covered": 522,
             "partial": 0,
             "missing": 0,
-            "excluded": 179
+            "excluded": 187
           },
           "incomplete": []
         },
         "rust": {
           "counts": {
-            "covered": 530,
+            "covered": 522,
             "partial": 0,
             "missing": 0,
-            "excluded": 179
+            "excluded": 187
           },
           "incomplete": []
         }
