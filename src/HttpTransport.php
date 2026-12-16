@@ -13,7 +13,7 @@ use Psr\Http\Message\ResponseInterface;
 
 final class HttpTransport
 {
-    public const SDK_VERSION = '0.1.0';
+    public const SDK_VERSION = '0.2.0';
     public const API_VERSION = '2026-09-22';
     private readonly ClientInterface $http;
     private readonly ApiHosts $hosts;
@@ -112,7 +112,7 @@ final class HttpTransport
                     $request['headers']['Content-Type'] = 'application/json';
                 }
             } elseif ($body !== null) {
-                $request['json'] = $body;
+                $request['json'] = self::jsonBody($body);
             }
             if ($options->cancellation !== null) {
                 $request['progress'] = static function () use ($options): void {
@@ -425,6 +425,15 @@ final class HttpTransport
             $error['details'] ?? null,
             $text('param')
         );
+    }
+
+    /**
+     * Every JSON request body in the API is an object, so an empty PHP array is sent as `{}`, never `[]`.
+     * @internal
+     */
+    public static function jsonBody(mixed $body): mixed
+    {
+        return $body === [] ? new \stdClass() : $body;
     }
 
     /**

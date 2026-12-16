@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "repository": "polymorfa/sdks",
-  "sourceSha": "23150658275244e8f8fdaee92b28e99e2c02db9f",
-  "fingerprint": "42354013619208bade387bf7844d19b4abe14368973d712c0621339f2b52da03",
+  "sourceSha": "f2f5300ff3c747c23c42b423db6907493527d474",
+  "fingerprint": "27d4abeb834ece1b08f8c6e0ec1552bdc341aef4b4235c7656fefcbd8449fc49",
   "channel": "stable",
   "versions": {
-    "semver": "0.1.0",
-    "python": "0.1.0",
-    "goTag": "packages/go/v0.1.0"
+    "semver": "0.2.0",
+    "python": "0.2.0",
+    "goTag": "packages/go/v0.2.0"
   },
   "sourceSdkCommit": "e24cb176fc1124f5fe852ff6c77902648fd13b4a",
   "acceptance": null,
@@ -15,23 +15,23 @@
     "apiAcceptance": "not-verified",
     "apiSource": {
       "repository": "polymorfa/polymorfa",
-      "sourceSha": "2281ae27351ec86d3f63be13851bee9815bf0296",
+      "sourceSha": "fefd76322f38d473811e40af9fed9ee02a0ad90e",
       "apiVersion": "2026-09-22",
       "contracts": {
         "messaging": {
           "sourcePath": "apps/api/docs/openapi.json",
-          "sha256": "ba1017277b8d20d3ff9db325ccb39a0d4af5a1c8994fd42c8b67d5d7c471d9cf"
+          "sha256": "52c2c6cab2ec7131e213c5e0f3020599e50191914393c512c61f76c43c688ee8"
         },
         "platform": {
           "sourcePath": "apps/api/docs/openapi.management.json",
-          "sha256": "aa9c8dbee53e2bbc84ec934cb878e2a616efa0e7143bdc78a408761732f96048"
+          "sha256": "c44d36769756588f119213dccd87a4c9554b3491c702d12ea6e5b2e719ddccd5"
         }
       }
     },
     "authorization": {
       "eventName": "workflow_dispatch",
       "ref": "refs/heads/main",
-      "runUrl": "https://github.com/polymorfa/sdks/actions/runs/49269690449",
+      "runUrl": "https://github.com/polymorfa/sdks/actions/runs/49883479193",
       "actor": "purpshell"
     },
     "featureContracts": [
@@ -230,61 +230,61 @@
     ],
     "coverage": {
       "path": "contracts/coverage.json",
-      "sha256": "69384bd7bc49ab830843dc96ee9ab75ae4a733789dcd5adf1c122b2470647d1e",
-      "sourceCommit": "2281ae27351ec86d3f63be13851bee9815bf0296",
-      "operationCount": 696,
+      "sha256": "522a58689a32e49b879ea1828a1ecd6e5f6f42abd981b81a1e867da8b2479dc1",
+      "sourceCommit": "fefd76322f38d473811e40af9fed9ee02a0ad90e",
+      "operationCount": 709,
       "languages": {
         "typescript": {
           "counts": {
-            "covered": 521,
+            "covered": 530,
             "partial": 0,
             "missing": 0,
-            "excluded": 175
+            "excluded": 179
           },
           "incomplete": []
         },
         "go": {
           "counts": {
-            "covered": 521,
+            "covered": 530,
             "partial": 0,
             "missing": 0,
-            "excluded": 175
+            "excluded": 179
           },
           "incomplete": []
         },
         "python": {
           "counts": {
-            "covered": 521,
+            "covered": 530,
             "partial": 0,
             "missing": 0,
-            "excluded": 175
+            "excluded": 179
           },
           "incomplete": []
         },
         "php": {
           "counts": {
-            "covered": 521,
+            "covered": 530,
             "partial": 0,
             "missing": 0,
-            "excluded": 175
+            "excluded": 179
           },
           "incomplete": []
         },
         "dotnet": {
           "counts": {
-            "covered": 521,
+            "covered": 530,
             "partial": 0,
             "missing": 0,
-            "excluded": 175
+            "excluded": 179
           },
           "incomplete": []
         },
         "rust": {
           "counts": {
-            "covered": 521,
+            "covered": 530,
             "partial": 0,
             "missing": 0,
-            "excluded": 175
+            "excluded": 179
           },
           "incomplete": []
         }
